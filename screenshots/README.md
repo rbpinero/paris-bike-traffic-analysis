@@ -1,4 +1,4 @@
-overview.png
-weather.png
-temporal-patterns.png
-flows.png
+- overview.png
+- weather.png
+- temporal-patterns.png
+- flows.png
