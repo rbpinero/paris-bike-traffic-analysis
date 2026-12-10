@@ -128,3 +128,12 @@ See the complete report included in this repository.
 - dashboard.pbix
 - dataset.xlsx
 - project documentation
+
+
+![Overview](screenshots/DA_Cycling%20in%20Paris_1.png)
+
+![Temporal Patterns](screenshots/DA_Cycling%20in%20Paris_2.png)
+
+![Weather Impact](screenshots/DA_Cycling%20in%20Paris_3.png)
+
+![Cycling Flows](screenshots/DA_Cycling%20in%20Paris_4.png)
