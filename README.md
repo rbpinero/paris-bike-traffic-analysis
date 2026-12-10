@@ -8,6 +8,12 @@ This project analyzes bicycle traffic patterns in Paris using data from permanen
 
 The objective was to identify temporal and spatial trends, understand external factors affecting cycling activity, and provide actionable insights for urban mobility planning.
 
+## Academic Context
+
+This project was developed as the final Capstone Project of the Data Analysis Bootcamp delivered by Liora Germany in partnership with Paris Panthéon-Sorbonne University.
+
+The project involved the complete data analytics lifecycle, including data collection, cleaning, feature engineering, exploratory data analysis, visualization, dashboard development, and business recommendations.
+
 ## Business Problem
 
 ### What factors influence bicycle traffic in Paris?
@@ -124,7 +130,7 @@ The analysis provides insights for:
 | Resource | Description |
 |-----------|-------------|
 | 📄 [Project Report](Final%20Report%20DA_Cycling%20Traffic%20in%20Paris.pdf) | Complete analysis, methodology, findings, and recommendations |
-| 📓 [Google Colab Notebook](DA_Project_Cycling_Traffic_in_Paris_July25.ipynb) | Data cleaning, feature engineering, exploratory analysis, and KPI development |
+| 📓 [Google Colab Notebook with Python](DA_Project_Cycling_Traffic_in_Paris_July25.ipynb) | Data cleaning, feature engineering, exploratory analysis, and KPI development |
 | 📊 Dashboard Screenshots | Interactive Power BI dashboard preview shown below |
 
 ## Team
