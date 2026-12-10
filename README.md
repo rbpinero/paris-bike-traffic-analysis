@@ -165,3 +165,5 @@ The analysis provides insights for:
 | Weather Impact | Cycling Flows |
 | :---: | :---: |
 | ![Weather Impact](screenshots/DA_Cycling%20in%20Paris_3.png) | ![Cycling Flows](screenshots/DA_Cycling%20in%20Paris_4.png) |
+
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/tu-usuario) | Explore more projects on my [GitHub Profile](https://github.com/rbpinero)
