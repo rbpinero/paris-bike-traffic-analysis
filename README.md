@@ -1,5 +1,7 @@
 # 🚲 Cycling Traffic in Paris
 
+Power BI and Python capstone project analyzing bicycle traffic patterns in Paris through temporal, weather, and geospatial analysis.
+
 ## Project Overview
 
 This project analyzes bicycle traffic patterns in Paris using data from permanent bike counters deployed throughout the city.
@@ -8,21 +10,23 @@ The objective was to identify temporal and spatial trends, understand external f
 
 ## Business Problem
 
-What factors influence bicycle traffic in Paris?
+### What factors influence bicycle traffic in Paris?
 
 Understanding cycling behavior helps city planners optimize infrastructure investments, improve mobility, reduce congestion, and support sustainable transportation initiatives.
 
 ## Dataset
 
-Source: Paris Open Data
+**Source:** Paris Open Data
 
-Dataset:
+### Main Dataset
+
 - Hourly bicycle counts
 - 910,813 records
 - 16 variables
 - 13 months of data
 
-Additional datasets:
+### Additional Datasets
+
 - Weather conditions
 - Public and school holidays
 - Paris arrondissement boundaries
@@ -61,7 +65,7 @@ Additional datasets:
 
 ### Dashboard Development
 
-Interactive Power BI dashboard focused on:
+An interactive Power BI dashboard was developed to explore:
 
 - Overview
 - Temporal patterns
@@ -70,11 +74,11 @@ Interactive Power BI dashboard focused on:
 
 ## Key Findings
 
-### Seasonality Matters
+### 🚴 Seasonality Matters
 
 Cycling activity peaks during spring and summer and decreases significantly during winter.
 
-### Strong Commuting Patterns
+### ⏰ Strong Commuting Patterns
 
 Two daily peaks were identified:
 
@@ -83,19 +87,19 @@ Two daily peaks were identified:
 
 The evening peak is considerably stronger.
 
-### Weather Influences Cycling
+### 🌧️ Weather Influences Cycling
 
 Heavy rain reduces cycling activity substantially.
 
-Optimal cycling activity occurs between 13°C and 19°C.
+Optimal cycling activity occurs between **13°C and 19°C**.
 
-### Central Paris Concentrates Traffic
+### 🏙️ Central Paris Concentrates Traffic
 
-The highest cycling density is concentrated in the central arrondissements and tourist areas.
+The highest cycling density is concentrated in central arrondissements and tourist areas.
 
-### Working Days Generate More Traffic
+### 📅 Working Days Generate More Traffic
 
-Average bike usage on working days is approximately 33% higher than on weekends and holidays.
+Average bike usage on working days is approximately **33% higher** than on weekends and holidays.
 
 ## Key KPIs
 
@@ -115,20 +119,21 @@ The analysis provides insights for:
 - Bike-sharing optimization
 - Sustainable transportation initiatives
 
+## Repository Contents
+
+| Resource | Description |
+|-----------|-------------|
+| 📄 [Project Report](Final%20Report%20DA_Cycling%20Traffic%20in%20Paris.pdf) | Complete analysis, methodology, findings, and recommendations |
+| 📓 [Google Colab Notebook](DA_Project_Cycling_Traffic_in_Paris_July25.ipynb) | Data cleaning, feature engineering, exploratory analysis, and KPI development |
+| 📊 Dashboard Screenshots | Interactive Power BI dashboard preview shown below |
+
 ## Team
 
 - Shraddha Agadi
 - Lorena Brockmann
 - Rocío Piñero
 
-## Project Report
-
-See the complete report included in this repository.
-
-- dashboard.pbix
-- dataset.xlsx
-- project documentation
-
+## Dashboard Preview
 
 ![Overview](screenshots/DA_Cycling%20in%20Paris_1.png)
 
