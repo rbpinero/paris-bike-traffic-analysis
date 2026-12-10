@@ -5,7 +5,7 @@
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-Data%20Modeling-0078D4?style=for-the-badge)
 
-Power BI and Python capstone project analyzing bicycle traffic patterns in Paris through temporal, weather and geospatial analysis.
+> An end-to-end Paris cycling traffic analysis using Python, Pandas, Power BI, DAX, weather data, holidays, and geospatial datasets.
 
 ## Project Overview
 
