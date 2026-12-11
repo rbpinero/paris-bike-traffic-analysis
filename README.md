@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF595E,20:FF924C,40:FFCA3A,60:8AC926,80:1982C4,100:6A4C93&height=190&section=header&text=Cycling%20Traffic%20in%20Paris&fontSize=40&fontColor=ffffff&desc=Python%20%7C%20SQL%20%7C%20Power%20BI&descSize=16" width="100%" alt="Cycling Traffic in Paris"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF595E,20:FF924C,40:FFCA3A,60:8AC926,80:1982C4,100:6A4C93&height=190&section=header&text=Cycling%20Traffic%20in%20Paris&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=&descAlignY=60&descSize=16" width="100%" alt="Cycling Traffic in Paris"/>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -39,22 +39,33 @@ Understanding cycling behavior helps city planners optimize infrastructure inves
 
 ## Dataset
 
-**Source:** Paris Open Data
+### Counter Data
 
-### Main Dataset
-
-* Hourly bicycle counts
+* **Main dataset:** [OpenData Paris - Comptage vélo - Données des compteurs](https://opendata.paris.fr/explore/dataset/comptage-velo-donnees-compteurs/information)
+* **Premerged dataset:** [OpenData Paris - Bike counting - Counters](https://parisdata.opendatasoft.com/explore/dataset/comptage-velo-compteurs/information/?disjunctive.id_compteur&disjunctive.nom_compteur&disjunctive.id&disjunctive.name&disjunctive.channel_id&disjunctive.channel_name&disjunctive.channel_sens&disjunctive.counter)
+* Hourly bicycle counts across permanent counters in Paris
 * 910,813 records (core 13-month analysis, supplemented by multi-year historical logs from 2022 to 2025 for rolling year-over-year comparisons)
 * 16 variables
 
-### Additional Datasets
+### Additional Datasets & Evaluated Sources
 
-* Weather conditions
-* Public and school holidays
-* Paris arrondissement boundaries (GeoJSON / TopoJSON)
-* Vélib' bike-sharing stations
-* Bike parking infrastructure
-* Population data by arrondissement
+* **Vélib' data:** [OpenData Paris - Vélib' - Location and characteristics of stations](https://opendata.paris.fr/explore/dataset/velib-emplacement-des-stations/table/)
+* **Weather:** [data.gouv.fr - Basic climatological data - hours](https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires/?resource_id=e5d64034-f9b3-415c-a7f1-abafb23b89bc)
+* **Holidays:**
+  * [Office Holidays - Public holidays in France](https://www.officeholidays.com/countries/france)
+  * [Expatica - French school holidays in 2024-2025](https://www.expatica.com/fr/education/children-education/school-holidays-in-france-137325/)
+* **Population of arrondissements:**
+  * [OpenData Paris - Districts](https://opendata.paris.fr/explore/dataset/arrondissements/export/?disjunctive.l_ar&disjunctive.c_arinsee&disjunctive.c_ar)
+  * [INSEE - Legal population 2021](https://www.insee.fr/fr/statistiques/7728806?sommaire=7728826)
+* **Evaluated traffic and infrastructure sources on Paris Open Data:**
+  * [Événements affectant la circulation parisienne (Events Affecting Traffic in Paris)](https://opendata.paris.fr/explore/dataset/circulation_evenement/information/): start and end time of the event, coordinates and "road closed" status.
+  * [Chantiers à Paris (Construction Sites in Paris)](https://opendata.paris.fr/explore/dataset/chantiers-a-paris/information/?disjunctive.chantier_categorie&disjunctive.chantier_synthese&disjunctive.moa_principal&disjunctive.cp_arrondissement&disjunctive.localisation_detail&disjunctive.localisation_stationnement): start and end date and coordinates.
+  * [Comptage multimodal - Comptages (Multimodal Counting: Bikes, Scooters, Motorbikes, Cars, Trucks, Buses)](https://opendata.paris.fr/explore/dataset/comptage-multimodal-comptages/information/?disjunctive.mode&disjunctive.trajectoire&disjunctive.voie&disjunctive.sens&disjunctive.label): vehicle type, vehicle count, direction of travel and coordinates.
+  * [Travaux perturbants la circulation (Roadworks Disrupting Traffic)](https://opendata.paris.fr/explore/dataset/chantiers-perturbants/information/?disjunctive.cp_arrondissement&disjunctive.maitre_ouvrage&disjunctive.objet&disjunctive.impact_circulation&disjunctive.niveau_perturbation&disjunctive.statut): start and end date and coordinates (evaluated against Construction Sites in Paris for potential overlap).
+  * [Linéaires d'aménagement cyclable (Cycling Infrastructure Layouts)](https://opendata.paris.fr/explore/dataset/amenagements-cyclables/information/?disjunctive.arrondissement&disjunctive.position_amenagement&disjunctive.vitesse_maximale_autorisee&disjunctive.source&disjunctive.amenagement): coordinates, side of the road, speed limit and bike lane length.
+  * [Aires piétonnes et assimilées (Pedestrian Zones and Similar Areas)](https://opendata.paris.fr/explore/dataset/aires-pietonnes/information/): coordinates and publication date in the Official Bulletin of Paris.
+  * [Plan de voirie - Pistes cyclables et couloirs de bus (Street Plan: Bike Lanes and Bus Lanes)](https://opendata.paris.fr/explore/dataset/plan-de-voirie-pistes-cyclables-et-couloirs-de-bus/information/?disjunctive.lib_classe&disjunctive.num_pave): coordinates and bike or bus lane classification (checked against Cycling Infrastructure Layouts for overlap).
+  * [Zones Touristiques Internationales (International Tourist Areas)](https://opendata.paris.fr/explore/dataset/zones-touristiques-internationales/information/?disjunctive.name): coordinates to examine traffic in tourist zones (evaluated and found limited in utility for this analysis).
 
 ---
 
