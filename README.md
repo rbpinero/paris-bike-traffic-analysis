@@ -1,11 +1,19 @@
-# 🚲 Cycling Traffic in Paris
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-Data%20Modeling-0078D4?style=for-the-badge)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF595E,20:FF924C,40:FFCA3A,60:8AC926,80:1982C4,100:6A4C93&height=190&section=header&text=Cycling%20Traffic%20in%20Paris&fontSize=40&fontColor=ffffff&desc=Python%20%7C%20SQL%20%7C%20Power%20BI&descSize=16" width="100%" alt="Cycling Traffic in Paris"/>
 
-> An end-to-end Paris cycling traffic analysis using Python, Pandas, Power BI, DAX, weather data, holidays, and geospatial datasets.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square&logo=powerbi&logoColor=white)
+
+</div>
+
+<div align="center">
+  <h3><em>An end-to-end Paris cycling traffic analysis using Python, Pandas, Power BI, DAX, weather data, holidays and geospatial datasets.</em></h3>
+</div>
+
+---
 
 ## Project Overview
 
@@ -19,11 +27,15 @@ This project was developed as the final Capstone Project of the Data Analysis Bo
 
 The project involved the complete data analytics lifecycle, including ETL pipeline development, data cleaning, feature engineering, exploratory data analysis, relational data modeling, dashboard development and business recommendations.
 
+---
+
 ## Business Problem
 
 ### What factors influence bicycle traffic in Paris?
 
 Understanding cycling behavior helps city planners optimize infrastructure investments, improve mobility, reduce congestion and support sustainable transportation initiatives.
+
+---
 
 ## Dataset
 
@@ -31,139 +43,156 @@ Understanding cycling behavior helps city planners optimize infrastructure inves
 
 ### Main Dataset
 
-- Hourly bicycle counts
-- 910,813 records (core 13-month analysis, supplemented by multi-year historical logs from 2022 to 2025 for rolling year-over-year comparisons)
-- 16 variables
+* Hourly bicycle counts
+* 910,813 records (core 13-month analysis, supplemented by multi-year historical logs from 2022 to 2025 for rolling year-over-year comparisons)
+* 16 variables
 
 ### Additional Datasets
 
-- Weather conditions
-- Public and school holidays
-- Paris arrondissement boundaries (GeoJSON / TopoJSON)
-- Vélib' bike-sharing stations
-- Bike parking infrastructure
-- Population data by arrondissement
+* Weather conditions
+* Public and school holidays
+* Paris arrondissement boundaries (GeoJSON / TopoJSON)
+* Vélib' bike-sharing stations
+* Bike parking infrastructure
+* Population data by arrondissement
 
-## Tools Used
+---
 
-- Python
-- Pandas
-- Matplotlib
-- Seaborn
-- Power BI
-- Power Query
-- DAX
-- GeoJSON / TopoJSON
-- Google Colab
+## Tools & Methodology
 
-## Methodology
+* **Stack:** Python, Pandas, Matplotlib, Seaborn, Power BI, Power Query, DAX, GeoJSON / TopoJSON, Google Colab
 
 ### End-to-End ETL Pipeline
 
-- **Extract:** Ingested raw multi-year bicycle counter logs, historical meteorological records, French holiday calendars and spatial GeoJSON files from Paris Open Data.
-- **Transform:** Standardized schemas, treated missing values, detected and filtered anomalies, extracted time-based and weather features and performed spatial joins using Python (Pandas) and Power Query.
-- **Load:** Structured and loaded the cleaned datasets into Power BI as normalized fact and dimension tables ready for analytical querying.
+* **Extract:** Ingested raw multi-year bicycle counter logs, historical meteorological records, French holiday calendars and spatial GeoJSON files from Paris Open Data.
+* **Transform:** Standardized schemas, treated missing values, detected and filtered anomalies, extracted time-based and weather features and performed spatial joins using Python (Pandas) and Power Query.
+* **Load:** Structured and loaded the cleaned datasets into Power BI as normalized fact and dimension tables ready for analytical querying.
 
 ### Analysis
 
-- Temporal analysis
-- Seasonal analysis
-- Weather impact analysis
-- Geospatial analysis
-- Outlier detection
-- KPI design
+* Temporal analysis
+* Seasonal analysis
+* Weather impact analysis
+* Geospatial analysis
+* Outlier detection
+* KPI design
 
 ### Data Modeling & DAX Architecture
 
-- Designed a multi-table relational data model integrating 15+ fact and dimension tables (`2022 COUNT`, `2023 COUNT`, `2024 COUNT`, `Combined count`) connected via spatial (`c_arinsee` arrondissement codes), temporal (`DateTimeTable`, `HOLIDAYS`) and environmental (`WEATHER`) keys.
-- Implemented dedicated sorting tables (`RainScaleOrder`, `DirectionSortTable`, `PeriodTable`) for custom visual ordering across charts.
-- Built a centralized `Measure` table containing custom DAX metrics for peak-hour traffic (`Afternoon Peak Count`) and rolling year-over-year comparisons (`Aug 2022–Jul 2023`, `Aug 2023–Jul 2024`, `Aug 2024–Jul 2025`).
+* Designed a multi-table relational data model integrating 15+ fact and dimension tables (`2022 COUNT`, `2023 COUNT`, `2024 COUNT`, `Combined count`) connected via spatial (`c_arinsee` arrondissement codes), temporal (`DateTimeTable`, `HOLIDAYS`) and environmental (`WEATHER`) keys.
+* Implemented dedicated sorting tables (`RainScaleOrder`, `DirectionSortTable`, `PeriodTable`) for custom visual ordering across charts.
+* Built a centralized `Measure` table containing custom DAX metrics for peak-hour traffic (`Afternoon Peak Count`) and rolling year-over-year comparisons (`Aug 2022–Jul 2023`, `Aug 2023–Jul 2024`, `Aug 2024–Jul 2025`).
 
 ### Dashboard Development
 
 An interactive multi-page Power BI dashboard was developed to explore:
 
-- Overview
-- Temporal patterns
-- Weather and holidays
-- Cycling flows
+* Overview
+* Temporal patterns
+* Weather and holidays
+* Cycling flows
 
-## Key Findings
+---
 
-### 🚴 Seasonality Matters
+## Key Findings & KPIs
 
-Cycling activity peaks during spring and summer and decreases significantly during winter.
+### Seasonality & Commuting
 
-### ⏰ Strong Commuting Patterns
+* **Peak season:** Cycling activity peaks during spring and summer and drops significantly during winter.
+* **Commuting peaks:** Two daily peaks stand out: morning commute (6–8 AM) and evening commute (4–6 PM), with a noticeably stronger evening peak.
+* **Working vs. non-working days:** Average bike usage on working days is roughly **33% higher** than on weekends and holidays (90 bikes/hour vs. 60 bikes/hour).
 
-Two daily peaks were identified:
+### Weather & Geography
 
-- Morning commute (6–8 AM)
-- Evening commute (4–6 PM)
+* **Weather impact:** Heavy rain reduces cycling substantially, while optimal activity occurs between **13°C and 19°C**.
+* **Spatial concentration:** The highest cycling density is concentrated in central arrondissements and tourist areas.
 
-The evening peak is considerably stronger.
+### Headline Metrics
 
-### 🌧️ Weather Influences Cycling
+* **Total Annual Bike Count:** 67M
+* **Peak Month:** June 2025
+* **Lowest Month:** December 2024
+* **Average Working Day Usage:** 90 bikes/hour
+* **Average Non-Working Day Usage:** 60 bikes/hour
 
-Heavy rain reduces cycling activity substantially.
-
-Optimal cycling activity occurs between **13°C and 19°C**.
-
-### 🏙️ Central Paris Concentrates Traffic
-
-The highest cycling density is concentrated in central arrondissements and tourist areas.
-
-### 📅 Working Days Generate More Traffic
-
-Average bike usage on working days is approximately **33% higher** than on weekends and holidays.
-
-## Key KPIs
-
-- **Total Annual Bike Count:** 67M
-- **Peak Month:** June 2025
-- **Lowest Month:** December 2024
-- **Average Working Day Usage:** 90 bikes/hour
-- **Average Non-Working Day Usage:** 60 bikes/hour
+---
 
 ## Project Outcomes
 
 The analysis provides insights for:
 
-- Urban planning and central corridor expansion
-- Bicycle infrastructure investments and seasonal maintenance scheduling
-- Public mobility policies
-- Bike-sharing (Vélib') peak-hour redistribution optimization
-- Sustainable transportation initiatives
+* Urban planning and central corridor expansion
+* Bicycle infrastructure investments and seasonal maintenance scheduling
+* Public mobility policies
+* Bike-sharing (Vélib') peak-hour redistribution optimization
+* Sustainable transportation initiatives
+
+---
 
 ## Repository Contents
 
 | Resource | Description |
 | :--- | :--- |
-| 📄 [Project Report](Final%20Report%20DA_Cycling%20Traffic%20in%20Paris.pdf) | Complete analysis, methodology, findings and recommendations |
-| 📓 [Google Colab Notebook with Python](DA_Project_Cycling_Traffic_in_Paris_July25.ipynb) | ETL, data cleaning, feature engineering, exploratory analysis and KPI development |
-| 🗄️ Data Model Architecture | Relational schema and table structure shown below |
-| 📊 Dashboard Screenshots | Interactive Power BI dashboard preview shown below |
+| [Project Report](Final%20Report%20DA_Cycling%20Traffic%20in%20Paris.pdf) | Complete analysis, methodology, findings and recommendations |
+| [Google Colab Notebook with Python](DA_Project_Cycling_Traffic_in_Paris_July25.ipynb) | ETL, data cleaning, feature engineering, exploratory analysis and KPI development |
+| Data Model Architecture | Relational schema and table structure shown below |
+| Dashboard Screenshots | Interactive Power BI dashboard preview shown below |
 
-## Team
-
-- Shraddha Agadi
-- Lorena Brockmann
-- Rocío Piñero
+---
 
 ## Data Model Preview
 
-| Relational Schema | Fact, Dimension & Measure Tables |
-| :---: | :---: |
-| ![Data Model Architecture](screenshots/model_architecture.png) | ![Data Tables Overview](screenshots/data_tables.png) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Relational Schema</h3>
+      <img src="screenshots/model_architecture.png" width="100%" height="260" alt="Data Model Architecture"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Fact, Dimension & Measure Tables</h3>
+      <img src="screenshots/data_tables.png" width="100%" height="260" alt="Data Tables Overview"/>
+    </td>
+  </tr>
+</table>
 
 ## Dashboard Preview
 
-| Overview | Temporal Patterns |
-| :---: | :---: |
-| ![Overview](screenshots/DA_Cycling%20in%20Paris_1.png) | ![Temporal Patterns](screenshots/DA_Cycling%20in%20Paris_2.png) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Overview</h3>
+      <img src="screenshots/DA_Cycling%20in%20Paris_1.png" width="100%" height="230" alt="Overview"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Temporal Patterns</h3>
+      <img src="screenshots/DA_Cycling%20in%20Paris_2.png" width="100%" height="230" alt="Temporal Patterns"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Weather Impact</h3>
+      <img src="screenshots/DA_Cycling%20in%20Paris_3.png" width="100%" height="230" alt="Weather Impact"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Cycling Flows</h3>
+      <img src="screenshots/DA_Cycling%20in%20Paris_4.png" width="100%" height="230" alt="Cycling Flows"/>
+    </td>
+  </tr>
+</table>
 
-| Weather Impact | Cycling Flows |
-| :---: | :---: |
-| ![Weather Impact](screenshots/DA_Cycling%20in%20Paris_3.png) | ![Cycling Flows](screenshots/DA_Cycling%20in%20Paris_4.png) |
+---
 
-📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/tu-usuario) | Explore more projects on my [GitHub Profile](https://github.com/rbpinero)
+## Team
+
+* Shraddha Agadi
+* Lorena Brockmann
+* Rocío Piñero
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/rociobpinero)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rbpinero)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF595E,20:FF924C,40:FFCA3A,60:8AC926,80:1982C4,100:6A4C93&height=90&section=footer" width="100%" alt="Footer"/>
+
+</div>
